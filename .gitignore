@@ -1,0 +1,11 @@
+.env
+data_lake/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.duckdb
+*.duckdb.tmp
+reporte_calidad.md

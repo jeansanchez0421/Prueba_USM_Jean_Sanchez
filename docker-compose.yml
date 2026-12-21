@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: mock_api/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      TOKEN_TTL: "300"
+      RATE_LIMIT: "60"
+      FAIL_RATE: "0.03"
+      CLIENT_ID: "candidato"
+      CLIENT_SECRET: "secreto-ficticio-123"
